@@ -3,16 +3,15 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { createPortal } from "react-dom";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
-import { FileText, Loader2, X } from "lucide-react";
+import { Download, FileText, Loader2, X } from "lucide-react";
 import { profile } from "@/content/profile";
 import { uiCopy } from "@/content/ui-copy";
 import { useTranslate } from "@/i18n/LanguageProvider";
 import { mergeClassNames } from "@/shared/lib/class-names";
 
 /**
- * Muestra el CV dentro de la misma página en un modal (div overlay).
- * No usa `target="_blank"` ni `download`: el visitante solo puede leerlo,
- * no se abre otra pestaña ni se dispara una descarga directa.
+ * Muestra el CV dentro de la misma página en un modal (div overlay), con un
+ * botón para descargar el PDF.
  *
  * El modal se monta con un portal en `document.body`: el header usa
  * `backdrop-filter`, que convierte a sus hijos `fixed` en relativos al header
@@ -20,9 +19,12 @@ import { mergeClassNames } from "@/shared/lib/class-names";
  */
 interface CvViewerProps {
   className?: string;
+  /** Shows a "Download CV" button next to the "View CV" trigger. */
+  showDownload?: boolean;
 }
 
 const PDF_VIEW_PARAMS = "#toolbar=0&navpanes=0&view=FitH";
+const RESUME_FILE_NAME = `CV-${profile.fullName.replaceAll(" ", "-")}.pdf`;
 
 const subscribeNoop = () => () => {};
 
@@ -31,7 +33,7 @@ function useIsClient(): boolean {
   return useSyncExternalStore(subscribeNoop, () => true, () => false);
 }
 
-export function CvViewer({ className }: CvViewerProps = {}) {
+export function CvViewer({ className, showDownload = false }: CvViewerProps = {}) {
   const translate = useTranslate();
   const prefersReducedMotion = useReducedMotion();
   const isClient = useIsClient();
@@ -134,6 +136,16 @@ export function CvViewer({ className }: CvViewerProps = {}) {
                 {translate(uiCopy.resume.escHint)}
               </span>
 
+              <a
+                href={profile.resumeUrl}
+                download={RESUME_FILE_NAME}
+                aria-label={translate(uiCopy.resume.download)}
+                className="inline-flex h-10 shrink-0 items-center gap-2 rounded-xl bg-linear-to-r from-accent-violet to-accent-cyan px-3 text-sm font-medium text-surface-base shadow-lg shadow-accent-violet/30 transition hover:brightness-110 sm:px-4"
+              >
+                <Download className="size-4" aria-hidden />
+                <span className="hidden sm:inline">{translate(uiCopy.resume.download)}</span>
+              </a>
+
               <button
                 ref={closeButtonRef}
                 type="button"
@@ -189,6 +201,20 @@ export function CvViewer({ className }: CvViewerProps = {}) {
         />
         {translate(uiCopy.hero.resumeAction)}
       </button>
+
+      {showDownload ? (
+        <a
+          href={profile.resumeUrl}
+          download={RESUME_FILE_NAME}
+          className="group inline-flex items-center gap-2 rounded-full border border-border-subtle bg-surface-base px-6 py-3 text-sm font-medium text-text-primary transition hover:border-accent-cyan/60 hover:bg-surface-raised"
+        >
+          <Download
+            className="size-4 text-text-secondary transition group-hover:text-accent-cyan"
+            aria-hidden
+          />
+          {translate(uiCopy.hero.downloadResumeAction)}
+        </a>
+      ) : null}
 
       {isClient ? createPortal(modal, document.body) : null}
     </>

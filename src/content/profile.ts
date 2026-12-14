@@ -30,8 +30,8 @@ export const profile: Profile = {
   ],
 
   summary: {
-    es: "Estudiante de Ingeniería de Sistemas Computacionales en la Universidad Privada del Norte (GPA 16/20), con experiencia profesional desarrollando software a medida para empresas y liderando un equipo de 15 desarrolladores.",
-    en: "Computer Systems Engineering student at Universidad Privada del Norte (GPA 16/20), with professional experience building custom software for companies and leading a team of 15 developers.",
+    es: "Egresado de Ingeniería de Sistemas Computacionales de la Universidad Privada del Norte (GPA 16/20), certificado como Big Data Analyst, con experiencia profesional desarrollando software a medida para empresas y liderando un equipo de 15 desarrolladores.",
+    en: "Computer Systems Engineering graduate from Universidad Privada del Norte (GPA 16/20), certified Big Data Analyst, with professional experience building custom software for companies and leading a team of 15 developers.",
   },
 
   location: {
@@ -44,22 +44,22 @@ export const profile: Profile = {
     en: "Open to new opportunities",
   },
 
-  email: "salinaspliegoanderson@gmail.com",
+  email: "benitesanderson2026@gmail.com",
 
   resumeUrl: "/CV-Anderson-Benites-Yupanqui.pdf",
 
   aboutParagraphs: [
     {
-      es: "Soy estudiante de Ingeniería de Sistemas Computacionales en la Universidad Privada del Norte, con un promedio de 16/20 y especialización en programación, modelado de software y análisis de datos. Me mueve la resolución de problemas reales y la mejora continua.",
-      en: "I am a Computer Systems Engineering student at Universidad Privada del Norte, with a 16/20 GPA and a focus on programming, software modeling, and data analysis. I am driven by solving real problems and by continuous improvement.",
+      es: "Soy egresado de Ingeniería de Sistemas Computacionales de la Universidad Privada del Norte (diciembre 2026), con un promedio de 16/20 y certificación por competencias en Big Data Analyst. Me especializo en programación, modelado de software y análisis de datos, y me mueve la resolución de problemas reales y la mejora continua.",
+      en: "I am a Computer Systems Engineering graduate from Universidad Privada del Norte (December 2026), with a 16/20 GPA and a competency-based Big Data Analyst certification. I focus on programming, software modeling, and data analysis, and I am driven by solving real problems and by continuous improvement.",
     },
     {
       es: "Fundé y dirijo KoW Development, un grupo de 15 estudiantes que desarrolla software para empresas reales. Ahí selecciono los proyectos, asigno los roles y superviso la arquitectura, cuidando que el equipo crezca técnicamente en cada entrega.",
       en: "I founded and lead KoW Development, a group of 15 students building software for real companies. There I select the projects, assign roles, and oversee the architecture, making sure the team grows technically with every delivery.",
     },
     {
-      es: "Mi experiencia profesional abarca desde una pasantía de 320 horas como Programador de Sistemas en POLYLINE S.A.C. hasta el desarrollo freelance de sistemas de logística, puntos de venta y automatizaciones con inteligencia artificial. Trabajo con C#, Python, Java, JavaScript y SQL, aplicando arquitectura de software a soluciones empresariales.",
-      en: "My professional experience ranges from a 320-hour internship as a Systems Programmer at POLYLINE S.A.C. to freelance work on logistics systems, point-of-sale platforms, and AI-driven automation. I work with C#, Python, Java, JavaScript, and SQL, applying software architecture to business solutions.",
+      es: "Mi experiencia profesional abarca desde una pasantía de 320 horas como Programador de Sistemas en POLYLINE S.A.C. hasta el desarrollo freelance de sistemas de logística, puntos de venta, migraciones a la nube (Azure) y automatizaciones con inteligencia artificial y visión computacional, con una invención en evaluación de patentabilidad. Trabajo con C#, Python, Java, TypeScript, JavaScript y SQL, aplicando arquitectura de software a soluciones empresariales.",
+      en: "My professional experience ranges from a 320-hour internship as a Systems Programmer at POLYLINE S.A.C. to freelance work on logistics systems, point-of-sale platforms, cloud migrations (Azure), and automation with artificial intelligence and computer vision, including an invention under patentability review. I work with C#, Python, Java, TypeScript, JavaScript, and SQL, applying software architecture to business solutions.",
     },
   ],
 
@@ -67,14 +67,14 @@ export const profile: Profile = {
     { value: "16/20", label: { es: "Promedio académico", en: "Academic GPA" } },
     { value: "15", label: { es: "Desarrolladores liderados", en: "Developers led" } },
     { value: "320 h", label: { es: "Pasantía profesional", en: "Professional internship" } },
-    { value: "5", label: { es: "Lenguajes de programación", en: "Programming languages" } },
+    { value: "6", label: { es: "Lenguajes de programación", en: "Programming languages" } },
   ],
 
   socialLinks: [
     {
       platform: "github",
       label: "GitHub",
-      url: "https://github.com/AndersonBenitesKoW",
+      url: "https://github.com/AndersonBenYup",
     },
     {
       platform: "linkedin",
@@ -83,8 +83,8 @@ export const profile: Profile = {
     },
     {
       platform: "email",
-      label: "salinaspliegoanderson@gmail.com",
-      url: "mailto:salinaspliegoanderson@gmail.com",
+      label: "benitesanderson2026@gmail.com",
+      url: "mailto:benitesanderson2026@gmail.com",
     },
     {
       platform: "whatsapp",
@@ -102,6 +102,9 @@ export const profile: Profile = {
         { name: "SQL", proficiency: 88 },
         { name: "SQL Server", proficiency: 85 },
         { name: "MySQL", proficiency: 78 },
+        { name: "Firestore", proficiency: 72 },
+        { name: "BoT-SORT (tracking)", proficiency: 75 },
+        { name: "LLMs (DeepSeek)", proficiency: 75 },
         { name: "Pandas / NumPy", proficiency: 78 },
         { name: "Google Colab (GPU)", proficiency: 80 },
         { name: "YOLOv11 / Ultralytics", proficiency: 80 },
@@ -115,6 +118,7 @@ export const profile: Profile = {
       name: { es: "Backend", en: "Backend" },
       skills: [
         { name: "C# / ASP.NET Core", proficiency: 88 },
+        { name: ".NET 10", proficiency: 80 },
         { name: "Python / FastAPI", proficiency: 85 },
         { name: "Java / Spring Boot", proficiency: 78 },
         { name: ".NET Framework (WinForms/WPF)", proficiency: 80 },
@@ -127,10 +131,12 @@ export const profile: Profile = {
       name: { es: "Frontend", en: "Frontend" },
       skills: [
         { name: "JavaScript", proficiency: 85 },
+        { name: "TypeScript", proficiency: 80 },
         { name: "Angular", proficiency: 82 },
         { name: "React", proficiency: 80 },
         { name: "HTML", proficiency: 90 },
         { name: "CSS", proficiency: 85 },
+        { name: "Tailwind CSS", proficiency: 80 },
       ],
     },
     {
@@ -143,6 +149,19 @@ export const profile: Profile = {
         { name: "Cisco Packet Tracer", proficiency: 80 },
         { name: "Wireless / WLAN", proficiency: 75 },
         { name: "LoRa / ESP32", proficiency: 72 },
+        { name: "Network Security", proficiency: 72 },
+      ],
+    },
+    {
+      id: "cloud",
+      icon: "devops",
+      name: { es: "Nube y Despliegue", en: "Cloud & Deployment" },
+      skills: [
+        { name: "Microsoft Azure", proficiency: 75 },
+        { name: "Vercel", proficiency: 80 },
+        { name: "Netlify", proficiency: 78 },
+        { name: "Railway", proficiency: 75 },
+        { name: "Firebase", proficiency: 75 },
       ],
     },
     {
@@ -151,7 +170,6 @@ export const profile: Profile = {
       name: { es: "Herramientas y Automatización", en: "Tooling & Automation" },
       skills: [
         { name: "Git", proficiency: 85 },
-        { name: "Firebase", proficiency: 75 },
         { name: "VS Code", proficiency: 90 },
         { name: "Roboflow", proficiency: 80 },
         { name: "n8n", proficiency: 70 },
@@ -250,6 +268,14 @@ export const profile: Profile = {
           en: "Fruit size is inferred from apparent size at a controlled capture distance, so inference resolution acts as a calibration parameter, not a performance setting",
         },
         {
+          es: "Invención derivada en evaluación de patentabilidad: «Dispositivo aéreo de captura óptica estereoscópica para la inspección de frutos en dosel agrícola» (Patentatón 2026-2, CATI-UPN)",
+          en: "Derived invention under patentability review: \"Aerial stereoscopic optical capture device for inspecting fruit in the agricultural canopy\" (Patentatón 2026-2, CATI-UPN)",
+        },
+        {
+          es: "Presentado en el AgroTech Challenge 2026 (Perú Tech Week), integrando estimación de calibre y detección de enfermedades",
+          en: "Presented at AgroTech Challenge 2026 (Peru Tech Week), combining size estimation and disease detection",
+        },
+        {
           es: "Dataset propio de paltas etiquetado en Roboflow y modelo entrenado sobre GPU en Google Colab y en clúster de cómputo",
           en: "Own avocado dataset labeled in Roboflow, with the model trained on GPU in Google Colab and on a compute cluster",
         },
@@ -266,6 +292,86 @@ export const profile: Profile = {
         "Railway",
         "Netlify",
       ],
+    },
+    {
+      id: "gore-rrhh",
+      name: "Sistema de Recursos Humanos",
+      year: 2026,
+      isFeatured: true,
+      tagline: {
+        es: "Gobierno Regional La Libertad · Evolución de software",
+        en: "La Libertad Regional Government · Software evolution",
+      },
+      description: {
+        es: "Evolución, mediante ingeniería inversa, del sistema de escritorio de la Oficina de Recursos Humanos a un sistema web desplegado en Microsoft Azure, con su base de datos SQL Server migrada también a la nube.",
+        en: "Reverse-engineered evolution of the Human Resources Office desktop system into a web system deployed on Microsoft Azure, with its SQL Server database also migrated to the cloud.",
+      },
+      outcomes: [
+        {
+          es: "Ingeniería inversa de un sistema real en producción",
+          en: "Reverse engineering of a real production system",
+        },
+        {
+          es: "Migración de escritorio a web desplegada en Azure",
+          en: "Desktop-to-web migration deployed on Azure",
+        },
+        {
+          es: "Base de datos SQL Server migrada a Azure",
+          en: "SQL Server database migrated to Azure",
+        },
+      ],
+      technologies: [".NET 10", "Tailwind CSS", "SQL Server", "T-SQL", "Microsoft Azure"],
+    },
+    {
+      id: "aut-sale-streaming",
+      name: "Aut-SaleStreaming",
+      year: 2026,
+      isFeatured: false,
+      tagline: {
+        es: "Proyecto propio · Automatización de ventas de streaming",
+        en: "Personal project · Streaming sales automation",
+      },
+      description: {
+        es: "Sistema que automatiza de punta a punta la venta de membresías de streaming: gestión de cuentas, cobros, renovación de membresías y atención al cliente por WhatsApp.",
+        en: "System that automates the sale of streaming memberships end to end: account management, payments, membership renewals, and customer support over WhatsApp.",
+      },
+      outcomes: [
+        { es: "Gestión automática de cuentas y cobros", en: "Automated account and payment management" },
+        { es: "Renovación de membresías sin intervención manual", en: "Membership renewals with no manual work" },
+        { es: "Atención al cliente por WhatsApp", en: "Customer support over WhatsApp" },
+      ],
+      technologies: ["TypeScript", "Vercel"],
+      liveUrl: "https://aut-sale-streaming.vercel.app",
+    },
+    {
+      id: "cola-justa",
+      name: "Cola Justa",
+      year: 2026,
+      isFeatured: false,
+      tagline: {
+        es: "Hackatón UPN × BCP 2026 · Reto «Respetar las reglas»",
+        en: "UPN × BCP Hackathon 2026 · \"Follow the rules\" challenge",
+      },
+      description: {
+        es: "Plataforma web para que respetar la cola en las agencias del banco sea lo más fácil: el cliente escanea un QR, recibe un turno visible y gana puntos al ser atendido en orden, con más puntos si cede su lugar a un adulto mayor o gestante.",
+        en: "Web platform that makes respecting the queue at bank branches effortless: customers scan a QR code, get a visible turn, and earn points for being served in order, with extra points for giving up their spot to an elderly or pregnant person.",
+      },
+      outcomes: [
+        {
+          es: "Pantalla de agencia con la cola y el % de respeto en vivo",
+          en: "Branch screen showing the queue and live respect rate",
+        },
+        {
+          es: "Panel de gestión con ranking de agencias",
+          en: "Management dashboard with a branch ranking",
+        },
+        {
+          es: "Sistema de puntos que premia ceder el turno",
+          en: "Points system that rewards giving up your turn",
+        },
+      ],
+      technologies: ["TypeScript", "Netlify"],
+      liveUrl: "https://bcphackaton.netlify.app",
     },
     {
       id: "kow-website",
@@ -464,7 +570,37 @@ export const profile: Profile = {
         en: "Computer Systems Engineering · GPA 16/20",
       },
       institution: "Universidad Privada del Norte",
-      period: { es: "2022 — 2027", en: "2022 — 2027" },
+      period: { es: "2022 — Dic. 2026", en: "2022 — Dec. 2026" },
+    },
+    {
+      id: "big-data-analyst",
+      title: {
+        es: "Certificación por competencias: Big Data Analyst",
+        en: "Competency-based certification: Big Data Analyst",
+      },
+      institution: "Universidad Privada del Norte",
+      period: { es: "Jun. 2026", en: "Jun. 2026" },
+    },
+    {
+      id: "cisco-network-security",
+      title: { es: "Network Security", en: "Network Security" },
+      institution: "Cisco Networking Academy / UPN",
+      period: { es: "Dic. 2026", en: "Dec. 2026" },
+    },
+    {
+      id: "wadhwani-ignite",
+      title: {
+        es: "Ignite Bootcamp – Venture Idea Development (10 h)",
+        en: "Ignite Bootcamp – Venture Idea Development (10 h)",
+      },
+      institution: "Wadhwani Foundation",
+      period: { es: "Nov. 2026", en: "Nov. 2026" },
+    },
+    {
+      id: "oracle-java",
+      title: { es: "Java Programming", en: "Java Programming" },
+      institution: "Oracle Academy / UPN",
+      period: { es: "Dic. 2025", en: "Dec. 2025" },
     },
     {
       id: "ccna",
@@ -474,6 +610,15 @@ export const profile: Profile = {
       },
       institution: "MTPE / Grupo Romero",
       period: { es: "Dic. 2025", en: "Dec. 2025" },
+    },
+    {
+      id: "oracle-sql",
+      title: {
+        es: "Database Programming with SQL",
+        en: "Database Programming with SQL",
+      },
+      institution: "Oracle Academy / UPN",
+      period: { es: "Jul. 2025", en: "Jul. 2025" },
     },
     {
       id: "english-a2",

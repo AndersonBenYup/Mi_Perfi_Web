@@ -23,12 +23,14 @@ export const uiCopy = {
     primaryAction: { es: "Trabajemos juntos", en: "Let's work together" },
     secondaryAction: { es: "Ver proyectos", en: "View projects" },
     resumeAction: { es: "Ver CV", en: "View CV" },
+    downloadResumeAction: { es: "Descargar CV", en: "Download CV" },
     scrollHint: { es: "Desliza para explorar", en: "Scroll to explore" },
   },
 
   resume: {
     title: { es: "Curriculum Vitae", en: "Curriculum Vitae" },
     close: { es: "Cerrar CV", en: "Close CV" },
+    download: { es: "Descargar", en: "Download" },
     loading: { es: "Cargando CV…", en: "Loading CV…" },
     escHint: { es: "para cerrar", en: "to close" },
   },
